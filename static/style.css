@@ -1,0 +1,382 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+    background: #0f1923;
+    color: #e0e0e0;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 40px 0 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #00d4aa;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+}
+
+.subtitle {
+    color: #8899a6;
+    font-size: 1.1rem;
+}
+
+/* Search Section */
+.search-section {
+    margin-bottom: 30px;
+}
+
+.search-bar {
+    display: flex;
+    gap: 10px;
+    max-width: 700px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.search-bar input {
+    flex: 1;
+    min-width: 250px;
+    padding: 14px 20px;
+    font-size: 1rem;
+    border: 2px solid #1e2d3d;
+    border-radius: 8px;
+    background: #1a2332;
+    color: #e0e0e0;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.search-bar input:focus {
+    border-color: #00d4aa;
+}
+
+.search-bar input::placeholder {
+    color: #5a6a7a;
+}
+
+.search-bar button {
+    padding: 14px 28px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+#search-btn {
+    background: #00d4aa;
+    color: #0f1923;
+}
+
+#search-btn:hover {
+    background: #00e6b8;
+    transform: translateY(-1px);
+}
+
+.add-btn {
+    background: #1e88e5;
+    color: white;
+}
+
+.add-btn:hover {
+    background: #2196f3;
+    transform: translateY(-1px);
+}
+
+/* Results Section */
+.results-section {
+    margin-bottom: 40px;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #1e2d3d;
+}
+
+.section-header h2 {
+    color: #e0e0e0;
+    font-size: 1.4rem;
+}
+
+#search-ticker {
+    color: #00d4aa;
+    font-weight: 700;
+}
+
+.badge {
+    background: #1e2d3d;
+    color: #00d4aa;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.articles-grid {
+    display: grid;
+    gap: 12px;
+}
+
+.article-card {
+    background: #1a2332;
+    border: 1px solid #1e2d3d;
+    border-radius: 10px;
+    padding: 18px 22px;
+    transition: all 0.2s;
+    cursor: pointer;
+    text-decoration: none;
+    display: block;
+    color: inherit;
+}
+
+.article-card:hover {
+    border-color: #00d4aa;
+    transform: translateX(4px);
+    background: #1e2938;
+}
+
+.article-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #e8eaed;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.article-meta {
+    display: flex;
+    gap: 16px;
+    font-size: 0.85rem;
+    color: #8899a6;
+    flex-wrap: wrap;
+}
+
+.article-source {
+    color: #1e88e5;
+    font-weight: 500;
+}
+
+.article-summary {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #8899a6;
+    line-height: 1.5;
+    max-height: 60px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Watchlist Section */
+.watchlist-section {
+    margin-top: 40px;
+}
+
+.watchlist-section h2 {
+    font-size: 1.6rem;
+    color: #e0e0e0;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #1e2d3d;
+}
+
+.empty-msg {
+    text-align: center;
+    color: #5a6a7a;
+    padding: 40px;
+    font-size: 1rem;
+}
+
+.watchlist-container {
+    display: grid;
+    gap: 20px;
+}
+
+.watchlist-card {
+    background: #1a2332;
+    border: 1px solid #1e2d3d;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.watchlist-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 22px;
+    background: #162029;
+    border-bottom: 1px solid #1e2d3d;
+    cursor: pointer;
+}
+
+.watchlist-card-header:hover {
+    background: #1a2639;
+}
+
+.watchlist-ticker {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #00d4aa;
+}
+
+.watchlist-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.new-badge {
+    background: #e53935;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+}
+
+.watchlist-meta {
+    font-size: 0.8rem;
+    color: #5a6a7a;
+}
+
+.remove-btn {
+    background: none;
+    border: 1px solid #e53935;
+    color: #e53935;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.remove-btn:hover {
+    background: #e53935;
+    color: white;
+}
+
+.watchlist-articles {
+    padding: 0 22px 16px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.watchlist-articles .article-card {
+    margin-top: 10px;
+    padding: 14px 16px;
+}
+
+/* Loading spinner */
+.loading {
+    text-align: center;
+    padding: 30px;
+    color: #5a6a7a;
+}
+
+.spinner {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border: 3px solid #1e2d3d;
+    border-top-color: #00d4aa;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin-bottom: 10px;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Toast notification */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #1a2332;
+    border: 1px solid #00d4aa;
+    color: #00d4aa;
+    padding: 14px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.3s;
+    z-index: 1000;
+    pointer-events: none;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.toast.error {
+    border-color: #e53935;
+    color: #e53935;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f1923;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1e2d3d;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #2a3d4d;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    .search-bar {
+        flex-direction: column;
+    }
+
+    .search-bar input {
+        min-width: auto;
+    }
+
+    .watchlist-card-header {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+}

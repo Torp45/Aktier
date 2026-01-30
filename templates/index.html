@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock News Tracker</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Stock News Tracker</h1>
+            <p class="subtitle">Search any stock and track the latest news</p>
+        </header>
+
+        <!-- Search Section -->
+        <div class="search-section">
+            <div class="search-bar">
+                <input
+                    type="text"
+                    id="ticker-input"
+                    placeholder="Enter stock ticker (e.g. AAPL, TSLA, MSFT)"
+                    autocomplete="off"
+                >
+                <button id="search-btn" onclick="searchStock()">Search</button>
+                <button id="add-btn" onclick="addToWatchlist()" class="add-btn" style="display:none;">
+                    + Add to Watchlist
+                </button>
+            </div>
+        </div>
+
+        <!-- Search Results -->
+        <div id="search-results" class="results-section" style="display:none;">
+            <div class="section-header">
+                <h2>News for <span id="search-ticker"></span></h2>
+                <span id="result-count" class="badge"></span>
+            </div>
+            <div id="search-articles" class="articles-grid"></div>
+        </div>
+
+        <!-- Watchlist Section -->
+        <div id="watchlist-section" class="watchlist-section">
+            <h2>Your Watchlist</h2>
+            <p id="empty-watchlist" class="empty-msg">
+                No stocks tracked yet. Search for a stock and click "Add to Watchlist" to start tracking.
+            </p>
+            <div id="watchlist-container" class="watchlist-container"></div>
+        </div>
+    </div>
+
+    <!-- Notification toast -->
+    <div id="toast" class="toast"></div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
